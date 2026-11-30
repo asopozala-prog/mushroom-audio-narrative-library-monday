@@ -1310,6 +1310,625 @@
           ]
         }
       ]
+    },
+    {
+      "id": "a_floating_village_of_human_improvisation_treptower_park_berlin",
+      "title": "A Floating Village Of Human Improvisation Treptower Park Berlin",
+      "description": "Along a quiet canal beside Treptower Park in Berlin, boats have remained moored for so long that they seem to have forgotten whether they were ever meant to leave. People have built small homes upon them, adding improvised gardens, places to drink beer, solar panels, and strange little bathing spaces, none of it particularly luxurious or easy to explain. Some people admire this floating village, others dislike it, and its inhabitants have arrived with different intentions that no longer need to make sense to anyone watching from the riverbank. The boats simply remain, neither monuments nor mistakes, carrying their peculiar human arrangements on the dark, slowly moving water. November is ending, and the village waits for the first day of December, the first frost, and the first snowfall. Nobody knows what these floating homes are ultimately for, but for now they are there, quietly holding their place between the river and the approaching winter.",
+      "scenes": [
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_01_batch_story/ef770ea70964a05a",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "Along a quiet canal beside Treptower Park in Berlin, boats have remained moored for so long that they seem to have forgotten whether they were ever meant to leave. People have built small homes upon them, adding improvised gardens, places to drink beer, solar panels, and strange little bathing spaces, none of it particularly luxurious or easy to explain. Some people admire this floating village, others dislike it, and its inhabitants have arrived with different intentions that no longer need to make sense to anyone watching from the riverbank. The boats simply remain, neither monuments nor mistakes, carrying their peculiar human arrangements on the dark, slowly moving water. November is ending, and the village waits for the first day of December, the first frost, and the first snowfall. Nobody knows what these floating homes are ultimately for, but for now they are there, quietly holding their place between the river and the approaching winter.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_01_batch_story/1/7c48898c-ae78-32da-f759-b6f70970464e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_01/7c48898c-ae78-32da-f759-b6f70970464e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_01/7c48898c-ae78-32da-f759-b6f70970464e.flac"
+                }
+              ],
+              "filename": "7c48898c-ae78-32da-f759-b6f70970464e"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_01_batch_story/1/2602d913-55c3-9a7e-843a-7f52a1e8ebf3.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_01/2602d913-55c3-9a7e-843a-7f52a1e8ebf3.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_01/2602d913-55c3-9a7e-843a-7f52a1e8ebf3.flac"
+                }
+              ],
+              "filename": "2602d913-55c3-9a7e-843a-7f52a1e8ebf3"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_01_batch_story/1/c135956b-5c0a-bc08-1951-e4528bdc75f6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_01/c135956b-5c0a-bc08-1951-e4528bdc75f6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_01/c135956b-5c0a-bc08-1951-e4528bdc75f6.flac"
+                }
+              ],
+              "filename": "c135956b-5c0a-bc08-1951-e4528bdc75f6"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_02_the_boats_that_forgot_to_leave/5fe0fe77caa30c41",
+          "title": "Track 02 The Boats That Forgot To Leave",
+          "order": 2,
+          "prompt": "Atmospheric ambient electronic instrumental, 60 BPM, deep resonant synthesizer drones, warm sustained analog pads and distant glass-like harmonics. Slow repeating three-note motif, subtle suspended minor harmonies, spacious natural reverb, almost imperceptible dynamic movement, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/1/1bbe0a60-8b36-bc94-ab31-402a0400cca2.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_01/1bbe0a60-8b36-bc94-ab31-402a0400cca2.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_01/1bbe0a60-8b36-bc94-ab31-402a0400cca2.flac"
+                }
+              ],
+              "filename": "1bbe0a60-8b36-bc94-ab31-402a0400cca2"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/1/14359f3d-cf95-9f2f-11cb-7db272628b0b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_01/14359f3d-cf95-9f2f-11cb-7db272628b0b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_01/14359f3d-cf95-9f2f-11cb-7db272628b0b.flac"
+                }
+              ],
+              "filename": "14359f3d-cf95-9f2f-11cb-7db272628b0b"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/1/4b028cee-fcc4-8ade-7a7f-2cd3cde4e620.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_01/4b028cee-fcc4-8ade-7a7f-2cd3cde4e620.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_01/4b028cee-fcc4-8ade-7a7f-2cd3cde4e620.flac"
+                }
+              ],
+              "filename": "4b028cee-fcc4-8ade-7a7f-2cd3cde4e620"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_03_gardens_built_above_the_water/d9a37c9c27c972fb",
+          "title": "Track 03 Gardens Built Above The Water",
+          "order": 3,
+          "prompt": "Tender melodic ambient electronic instrumental, 64 BPM, intimate electric piano, warm analog synthesizer pads, delicate bell harmonics and deep soft bass. Gentle descending four-note melody, slowly shifting major seventh harmonies, spacious reverberation, soft rounded note attacks, restrained organic warmth, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/1/8274857a-c121-140c-91eb-372e593a2741.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_01/8274857a-c121-140c-91eb-372e593a2741.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_01/8274857a-c121-140c-91eb-372e593a2741.flac"
+                }
+              ],
+              "filename": "8274857a-c121-140c-91eb-372e593a2741"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/1/26bb17c4-004e-d03f-785d-4a510b60d680.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_01/26bb17c4-004e-d03f-785d-4a510b60d680.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_01/26bb17c4-004e-d03f-785d-4a510b60d680.flac"
+                }
+              ],
+              "filename": "26bb17c4-004e-d03f-785d-4a510b60d680"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/1/afa2aad1-0672-05e3-b7af-7da7fb58347f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_01/afa2aad1-0672-05e3-b7af-7da7fb58347f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_01/afa2aad1-0672-05e3-b7af-7da7fb58347f.flac"
+                }
+              ],
+              "filename": "afa2aad1-0672-05e3-b7af-7da7fb58347f"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_04_the_unexplained_architecture_of_home/c0031c0400b16b53",
+          "title": "Track 04 The Unexplained Architecture Of Home",
+          "order": 4,
+          "prompt": "Mysterious atmospheric ambient electronic instrumental, 58 BPM, low analog synthesizer drones, slowly evolving warm pads and distant shimmering harmonics. Sparse repeating melodic fragments, suspended unresolved chords, subtle harmonic movement, long overlapping tones, gentle gradual swells, no percussion, no sharp transients, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/1/f389ab1f-10c9-0411-da3b-744e46e2b244.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_01/f389ab1f-10c9-0411-da3b-744e46e2b244.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_01/f389ab1f-10c9-0411-da3b-744e46e2b244.flac"
+                }
+              ],
+              "filename": "f389ab1f-10c9-0411-da3b-744e46e2b244"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/1/c0b205dd-d3ef-f070-58e7-fac756eb9125.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_01/c0b205dd-d3ef-f070-58e7-fac756eb9125.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_01/c0b205dd-d3ef-f070-58e7-fac756eb9125.flac"
+                }
+              ],
+              "filename": "c0b205dd-d3ef-f070-58e7-fac756eb9125"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/1/f2876f8d-7de7-a61b-a5af-91839b072732.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_01/f2876f8d-7de7-a61b-a5af-91839b072732.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_01/f2876f8d-7de7-a61b-a5af-91839b072732.flac"
+                }
+              ],
+              "filename": "f2876f8d-7de7-a61b-a5af-91839b072732"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_05_some_people_love_it_some_people_do_not/544f04657ddec233",
+          "title": "Track 05 Some People Love It Some People Do Not",
+          "order": 5,
+          "prompt": "Contemplative melodic ambient electronica instrumental, 66 BPM, expressive soft analog synthesizer lead, deep rounded bass and layered atmospheric pads. Two contrasting melodic phrases gradually intertwine, gentle minor-to-major harmonic movement without full resolution, slow continuous pulse, restrained dynamics, smooth legato textures, no drums, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/1/6f94924f-c9a5-4d99-f82e-01670777b9d5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_01/6f94924f-c9a5-4d99-f82e-01670777b9d5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_01/6f94924f-c9a5-4d99-f82e-01670777b9d5.flac"
+                }
+              ],
+              "filename": "6f94924f-c9a5-4d99-f82e-01670777b9d5"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/1/14a2f0e3-416d-a332-c9bb-68520a65e5dc.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_01/14a2f0e3-416d-a332-c9bb-68520a65e5dc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_01/14a2f0e3-416d-a332-c9bb-68520a65e5dc.flac"
+                }
+              ],
+              "filename": "14a2f0e3-416d-a332-c9bb-68520a65e5dc"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/1/19223505-92d3-4667-30c2-560565569a15.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_01/19223505-92d3-4667-30c2-560565569a15.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_01/19223505-92d3-4667-30c2-560565569a15.flac"
+                }
+              ],
+              "filename": "19223505-92d3-4667-30c2-560565569a15"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_06_solar_panels_under_the_november_sun/4ef5044757762775",
+          "title": "Track 06 Solar Panels Under The November Sun",
+          "order": 6,
+          "prompt": "Luminous minimal ambient electronic instrumental, 62 BPM, translucent synthesizer harmonics, warm sustained analog pads, intimate electric piano and faint soft bass pulses. Slow ascending three-note melody, pale suspended major harmonies, delicate shimmering overtones, gradual radiant expansion, soft rounded attacks, no percussion, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/1/830449ee-62c9-9e97-640e-229f64ada8dd.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_01/830449ee-62c9-9e97-640e-229f64ada8dd.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_01/830449ee-62c9-9e97-640e-229f64ada8dd.flac"
+                }
+              ],
+              "filename": "830449ee-62c9-9e97-640e-229f64ada8dd"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/1/15f0edf8-ca1b-843f-6c3a-f6d95823dde9.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_01/15f0edf8-ca1b-843f-6c3a-f6d95823dde9.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_01/15f0edf8-ca1b-843f-6c3a-f6d95823dde9.flac"
+                }
+              ],
+              "filename": "15f0edf8-ca1b-843f-6c3a-f6d95823dde9"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/1/fe136e33-6126-8b73-2424-a8b9e98d8c23.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_01/fe136e33-6126-8b73-2424-a8b9e98d8c23.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_01/fe136e33-6126-8b73-2424-a8b9e98d8c23.flac"
+                }
+              ],
+              "filename": "fe136e33-6126-8b73-2424-a8b9e98d8c23"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_07_the_water_does_not_ask_for_reasons/910d481e60cc9f12",
+          "title": "Track 07 The Water Does Not Ask For Reasons",
+          "order": 7,
+          "prompt": "Deep meditative ambient electronic instrumental, 56 BPM, resonant low synthesizer drones, warm slowly modulating pads and distant glass-like tones. Long descending melodic gestures, gently shifting minor seventh harmonies, spacious natural reverb, seamless overlapping textures, extremely restrained dynamics, no drums, no rhythmic accents, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/1/56a0c095-dac9-abe0-7af3-e335c0c21695.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_01/56a0c095-dac9-abe0-7af3-e335c0c21695.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_01/56a0c095-dac9-abe0-7af3-e335c0c21695.flac"
+                }
+              ],
+              "filename": "56a0c095-dac9-abe0-7af3-e335c0c21695"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/1/d410735c-5e57-eeef-064b-88547d0fdf7e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_01/d410735c-5e57-eeef-064b-88547d0fdf7e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_01/d410735c-5e57-eeef-064b-88547d0fdf7e.flac"
+                }
+              ],
+              "filename": "d410735c-5e57-eeef-064b-88547d0fdf7e"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/1/bbac098f-bf7b-15f9-9b99-afcc5653299f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_01/bbac098f-bf7b-15f9-9b99-afcc5653299f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_01/bbac098f-bf7b-15f9-9b99-afcc5653299f.flac"
+                }
+              ],
+              "filename": "bbac098f-bf7b-15f9-9b99-afcc5653299f"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_08_the_last_evening_of_november/6b2f97e5f370eaa6",
+          "title": "Track 08 The Last Evening Of November",
+          "order": 8,
+          "prompt": "Melancholic melodic ambient electronic instrumental, 60 BPM, intimate electric piano, deep warm analog synthesizer pads, delicate distant bell harmonics and soft rounded bass. Patient repeating melody, suspended minor harmonies slowly opening into muted major chords, gentle continuous pulse, long peaceful decrescendo, no percussion, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/1/20695c72-33cb-9e76-125b-70bb21ec02e5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_01/20695c72-33cb-9e76-125b-70bb21ec02e5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_01/20695c72-33cb-9e76-125b-70bb21ec02e5.flac"
+                }
+              ],
+              "filename": "20695c72-33cb-9e76-125b-70bb21ec02e5"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/1/753b7498-0bed-589b-fba7-98cc43462d56.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_01/753b7498-0bed-589b-fba7-98cc43462d56.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_01/753b7498-0bed-589b-fba7-98cc43462d56.flac"
+                }
+              ],
+              "filename": "753b7498-0bed-589b-fba7-98cc43462d56"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/1/a4a0424f-7116-5775-8698-7b99908ccad1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_01/a4a0424f-7116-5775-8698-7b99908ccad1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_01/a4a0424f-7116-5775-8698-7b99908ccad1.flac"
+                }
+              ],
+              "filename": "a4a0424f-7116-5775-8698-7b99908ccad1"
+            }
+          ]
+        },
+        {
+          "id": "a_floating_village_of_human_improvisation_treptower_park_berlin/track_09_waiting_for_the_first_snowfall/b01a566dd2647c8d",
+          "title": "Track 09 Waiting For The First Snowfall",
+          "order": 9,
+          "prompt": "Luminous atmospheric ambient electronic instrumental, 62 BPM, expressive soft analog synthesizer lead, warm sustained pads, distant crystalline harmonics and deep gentle bass. Slow ascending melody recalling the opening three-note motif, suspended major-minor harmonies, spacious natural reverb, gradual delicate crescendo followed by a long fading resolution, no drums, no sharp transients, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/1/5a6e2820-7409-a6eb-9847-42123b2063a1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_01/5a6e2820-7409-a6eb-9847-42123b2063a1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_01/5a6e2820-7409-a6eb-9847-42123b2063a1.flac"
+                }
+              ],
+              "filename": "5a6e2820-7409-a6eb-9847-42123b2063a1"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/1/a5e0e466-29a5-80ac-e4ce-0d4a8a5c1b44.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_01/a5e0e466-29a5-80ac-e4ce-0d4a8a5c1b44.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_01/a5e0e466-29a5-80ac-e4ce-0d4a8a5c1b44.flac"
+                }
+              ],
+              "filename": "a5e0e466-29a5-80ac-e4ce-0d4a8a5c1b44"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/1/39906a98-c19d-96ef-47d2-987210ce95cc.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_01/39906a98-c19d-96ef-47d2-987210ce95cc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_01/39906a98-c19d-96ef-47d2-987210ce95cc.flac"
+                }
+              ],
+              "filename": "39906a98-c19d-96ef-47d2-987210ce95cc"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
