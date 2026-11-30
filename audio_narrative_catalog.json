@@ -1381,6 +1381,26 @@
                 }
               ],
               "filename": "c135956b-5c0a-bc08-1951-e4528bdc75f6"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_01_batch_story/2/e58c9aff-e50e-aafa-92a8-b25db1aed004.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_02/e58c9aff-e50e-aafa-92a8-b25db1aed004.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_01_batch_story/variation_02/e58c9aff-e50e-aafa-92a8-b25db1aed004.flac"
+                }
+              ],
+              "filename": "e58c9aff-e50e-aafa-92a8-b25db1aed004"
             }
           ]
         },
@@ -1449,6 +1469,26 @@
                 }
               ],
               "filename": "4b028cee-fcc4-8ade-7a7f-2cd3cde4e620"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/2/65670b99-5708-6c10-3040-81c6c20f2f47.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_02/65670b99-5708-6c10-3040-81c6c20f2f47.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_02_the_boats_that_forgot_to_leave/variation_02/65670b99-5708-6c10-3040-81c6c20f2f47.flac"
+                }
+              ],
+              "filename": "65670b99-5708-6c10-3040-81c6c20f2f47"
             }
           ]
         },
@@ -1517,6 +1557,26 @@
                 }
               ],
               "filename": "afa2aad1-0672-05e3-b7af-7da7fb58347f"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/2/b54bdf90-174f-2fbe-5e62-3527582e9e17.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_02/b54bdf90-174f-2fbe-5e62-3527582e9e17.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_03_gardens_built_above_the_water/variation_02/b54bdf90-174f-2fbe-5e62-3527582e9e17.flac"
+                }
+              ],
+              "filename": "b54bdf90-174f-2fbe-5e62-3527582e9e17"
             }
           ]
         },
@@ -1585,6 +1645,26 @@
                 }
               ],
               "filename": "f2876f8d-7de7-a61b-a5af-91839b072732"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/2/90e817d6-bddf-53a1-080d-8a40487d0cdf.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_02/90e817d6-bddf-53a1-080d-8a40487d0cdf.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_04_the_unexplained_architecture_of_home/variation_02/90e817d6-bddf-53a1-080d-8a40487d0cdf.flac"
+                }
+              ],
+              "filename": "90e817d6-bddf-53a1-080d-8a40487d0cdf"
             }
           ]
         },
@@ -1653,6 +1733,26 @@
                 }
               ],
               "filename": "19223505-92d3-4667-30c2-560565569a15"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/2/82863db8-2411-352e-2356-a4888f742dac.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_02/82863db8-2411-352e-2356-a4888f742dac.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_05_some_people_love_it_some_people_do_not/variation_02/82863db8-2411-352e-2356-a4888f742dac.flac"
+                }
+              ],
+              "filename": "82863db8-2411-352e-2356-a4888f742dac"
             }
           ]
         },
@@ -1721,6 +1821,26 @@
                 }
               ],
               "filename": "fe136e33-6126-8b73-2424-a8b9e98d8c23"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/2/d3542334-bce7-2891-b616-f721588d99da.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_02/d3542334-bce7-2891-b616-f721588d99da.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_06_solar_panels_under_the_november_sun/variation_02/d3542334-bce7-2891-b616-f721588d99da.flac"
+                }
+              ],
+              "filename": "d3542334-bce7-2891-b616-f721588d99da"
             }
           ]
         },
@@ -1789,6 +1909,26 @@
                 }
               ],
               "filename": "bbac098f-bf7b-15f9-9b99-afcc5653299f"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/2/23bc700c-af7b-6beb-a658-dc3151f6ffb8.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_02/23bc700c-af7b-6beb-a658-dc3151f6ffb8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_07_the_water_does_not_ask_for_reasons/variation_02/23bc700c-af7b-6beb-a658-dc3151f6ffb8.flac"
+                }
+              ],
+              "filename": "23bc700c-af7b-6beb-a658-dc3151f6ffb8"
             }
           ]
         },
@@ -1857,6 +1997,26 @@
                 }
               ],
               "filename": "a4a0424f-7116-5775-8698-7b99908ccad1"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/2/04f39513-8385-e3cf-f74d-f8d69e86a162.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_02/04f39513-8385-e3cf-f74d-f8d69e86a162.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_08_the_last_evening_of_november/variation_02/04f39513-8385-e3cf-f74d-f8d69e86a162.flac"
+                }
+              ],
+              "filename": "04f39513-8385-e3cf-f74d-f8d69e86a162"
             }
           ]
         },
@@ -1925,6 +2085,26 @@
                 }
               ],
               "filename": "39906a98-c19d-96ef-47d2-987210ce95cc"
+            },
+            {
+              "id": "studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/2/6926f0b6-2388-70d0-93f8-437c6b60c565.flac",
+              "model": "ACE-Step 1.5 · LM+SFT",
+              "generation_turn": 2,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio-b",
+              "route": "sft_lm",
+              "batch_size": 1,
+              "timestamp": 1796072248.7438755,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_02/6926f0b6-2388-70d0-93f8-437c6b60c565.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_3242bbfd802042b9/track_09_waiting_for_the_first_snowfall/variation_02/6926f0b6-2388-70d0-93f8-437c6b60c565.flac"
+                }
+              ],
+              "filename": "6926f0b6-2388-70d0-93f8-437c6b60c565"
             }
           ]
         }
