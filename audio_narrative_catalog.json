@@ -2649,6 +2649,557 @@
           ]
         }
       ]
+    },
+    {
+      "id": "flicker_and_santa_in_the_winter_forest_sacred_music",
+      "title": "Flicker And Santa In The Winter Forest Sacred Music",
+      "description": "In the early days of December, Flicker, the wandering red fox, encounters a Santa Claus on his way to an early shift at a Christmas market, walking through Berlin's Grunewald forest. Above them, the dark branches are almost entirely bare, while beneath their feet a thick carpet of moist autumn leaves absorbs the sound of their footsteps. The fox belongs to the forest, while Santa belongs to the human imagination of winter, yet for a little while they travel through the same quiet world. The forest feels like an ancient cathedral without walls, its bare trees rising like pillars and its pale winter sky opening above them. Somewhere between the damp earth and the approaching Christmas season, the silence begins to resemble sacred music, deep human voices, distant bells, and the long breathing tones of an organ. Neither creature needs to explain the encounter; they simply continue walking beneath the branches.",
+      "scenes": [
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_01_batch_story/301d428e3699fc72",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "In the early days of December, Flicker, the wandering red fox, encounters a Santa Claus on his way to an early shift at a Christmas market, walking through Berlin's Grunewald forest. Above them, the dark branches are almost entirely bare, while beneath their feet a thick carpet of moist autumn leaves absorbs the sound of their footsteps. The fox belongs to the forest, while Santa belongs to the human imagination of winter, yet for a little while they travel through the same quiet world. The forest feels like an ancient cathedral without walls, its bare trees rising like pillars and its pale winter sky opening above them. Somewhere between the damp earth and the approaching Christmas season, the silence begins to resemble sacred music, deep human voices, distant bells, and the long breathing tones of an organ. Neither creature needs to explain the encounter; they simply continue walking beneath the branches.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_01_batch_story/1/e4d206f0-50de-b3d5-9359-143462b3a09b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_01_batch_story/variation_01/e4d206f0-50de-b3d5-9359-143462b3a09b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_01_batch_story/variation_01/e4d206f0-50de-b3d5-9359-143462b3a09b.flac"
+                }
+              ],
+              "filename": "e4d206f0-50de-b3d5-9359-143462b3a09b"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_01_batch_story/1/cc998b40-e693-e9bc-800f-43359720cb8c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_01_batch_story/variation_01/cc998b40-e693-e9bc-800f-43359720cb8c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_01_batch_story/variation_01/cc998b40-e693-e9bc-800f-43359720cb8c.flac"
+                }
+              ],
+              "filename": "cc998b40-e693-e9bc-800f-43359720cb8c"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_01_batch_story/1/90a07a24-8bae-50f3-678c-e45f861e85fc.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_01_batch_story/variation_01/90a07a24-8bae-50f3-678c-e45f861e85fc.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_01_batch_story/variation_01/90a07a24-8bae-50f3-678c-e45f861e85fc.flac"
+                }
+              ],
+              "filename": "90a07a24-8bae-50f3-678c-e45f861e85fc"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_02_the_cathedral_without_walls/c342f6b4b41ccb1e",
+          "title": "Track 02 The Cathedral Without Walls",
+          "order": 2,
+          "prompt": "Sacred ambient choral instrumental, 56 BPM, deep male Orthodox-style choir singing sustained wordless vowels, warm low vocal drones and distant resonant harmonics. Slow descending four-note chant melody, ancient modal harmonies, spacious cathedral reverb, gentle overlapping voices, a cappella, no percussion, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/1/41b2d1f9-c888-4d0f-1fc9-3a73791825c8.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/variation_01/41b2d1f9-c888-4d0f-1fc9-3a73791825c8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/variation_01/41b2d1f9-c888-4d0f-1fc9-3a73791825c8.flac"
+                }
+              ],
+              "filename": "41b2d1f9-c888-4d0f-1fc9-3a73791825c8"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/1/d7c9053a-ac4d-323b-eae0-e5f19a42f67f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/variation_01/d7c9053a-ac4d-323b-eae0-e5f19a42f67f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/variation_01/d7c9053a-ac4d-323b-eae0-e5f19a42f67f.flac"
+                }
+              ],
+              "filename": "d7c9053a-ac4d-323b-eae0-e5f19a42f67f"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/1/6688fe73-8c9f-b12d-7f36-1a58d56168db.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/variation_01/6688fe73-8c9f-b12d-7f36-1a58d56168db.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_02_the_cathedral_without_walls/variation_01/6688fe73-8c9f-b12d-7f36-1a58d56168db.flac"
+                }
+              ],
+              "filename": "6688fe73-8c9f-b12d-7f36-1a58d56168db"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_03_the_organ_beneath_the_bare_branches/cd4d206be521b641",
+          "title": "Track 03 The Organ Beneath The Bare Branches",
+          "order": 3,
+          "prompt": "Solemn sacred organ ambient music, 58 BPM, deep pipe organ pedals, warm sustained organ flutes and delicate upper organ registers. Slow repeating three-note melody, suspended minor harmonies gradually opening into luminous major chords, long resonant tones, spacious church acoustics, no percussion, no choir, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/1/0e00ec10-cdac-0cc3-cc89-ff2bd559c858.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/variation_01/0e00ec10-cdac-0cc3-cc89-ff2bd559c858.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/variation_01/0e00ec10-cdac-0cc3-cc89-ff2bd559c858.flac"
+                }
+              ],
+              "filename": "0e00ec10-cdac-0cc3-cc89-ff2bd559c858"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/1/4b2696b6-bab7-4767-34fd-04c1d93d599d.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/variation_01/4b2696b6-bab7-4767-34fd-04c1d93d599d.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/variation_01/4b2696b6-bab7-4767-34fd-04c1d93d599d.flac"
+                }
+              ],
+              "filename": "4b2696b6-bab7-4767-34fd-04c1d93d599d"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/1/1233c199-e820-cbbf-443e-6a3c92552200.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/variation_01/1233c199-e820-cbbf-443e-6a3c92552200.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_03_the_organ_beneath_the_bare_branches/variation_01/1233c199-e820-cbbf-443e-6a3c92552200.flac"
+                }
+              ],
+              "filename": "1233c199-e820-cbbf-443e-6a3c92552200"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_04_flicker_hears_the_winter_choir/0f5175454d5ffadd",
+          "title": "Track 04 Flicker Hears The Winter Choir",
+          "order": 4,
+          "prompt": "Tender Orthodox-inspired sacred choral music, 60 BPM, low male bass choir, warm baritone voices and delicate higher choral harmonies. Gentle legato chant melody, rich modal harmonies, slow overlapping vocal phrases, deep natural reverberation, restrained emotional warmth, unaccompanied choir, wordless singing, no instruments, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/1/63aed20d-01e8-57e6-62f2-a3264815548a.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/variation_01/63aed20d-01e8-57e6-62f2-a3264815548a.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/variation_01/63aed20d-01e8-57e6-62f2-a3264815548a.flac"
+                }
+              ],
+              "filename": "63aed20d-01e8-57e6-62f2-a3264815548a"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/1/0fd2fca0-b134-9191-2524-c5d8e59e660e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/variation_01/0fd2fca0-b134-9191-2524-c5d8e59e660e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/variation_01/0fd2fca0-b134-9191-2524-c5d8e59e660e.flac"
+                }
+              ],
+              "filename": "0fd2fca0-b134-9191-2524-c5d8e59e660e"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/1/e23e706c-36a2-dbda-6f36-7ed8ab8e0235.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/variation_01/e23e706c-36a2-dbda-6f36-7ed8ab8e0235.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_04_flicker_hears_the_winter_choir/variation_01/e23e706c-36a2-dbda-6f36-7ed8ab8e0235.flac"
+                }
+              ],
+              "filename": "e23e706c-36a2-dbda-6f36-7ed8ab8e0235"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_05_santa_walking_through_the_moist_leaves/f7feecf44b883e3e",
+          "title": "Track 05 Santa Walking Through The Moist Leaves",
+          "order": 5,
+          "prompt": "Atmospheric sacred ambient electronic music, 62 BPM, soft pipe organ, warm analog synthesizer pads, deep rounded bass and distant wordless male choir. Patient descending melody, suspended minor seventh harmonies, smooth sustained textures, gentle continuous movement, spacious natural reverb, no drums, no sharp attacks, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/1/5f789a77-8ae6-82b4-5e51-c6483ba67831.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/variation_01/5f789a77-8ae6-82b4-5e51-c6483ba67831.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/variation_01/5f789a77-8ae6-82b4-5e51-c6483ba67831.flac"
+                }
+              ],
+              "filename": "5f789a77-8ae6-82b4-5e51-c6483ba67831"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/1/43a581b7-095b-4ab8-3560-b12865eebf34.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/variation_01/43a581b7-095b-4ab8-3560-b12865eebf34.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/variation_01/43a581b7-095b-4ab8-3560-b12865eebf34.flac"
+                }
+              ],
+              "filename": "43a581b7-095b-4ab8-3560-b12865eebf34"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/1/29067fc8-0212-f141-2e18-becd9288203e.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/variation_01/29067fc8-0212-f141-2e18-becd9288203e.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_05_santa_walking_through_the_moist_leaves/variation_01/29067fc8-0212-f141-2e18-becd9288203e.flac"
+                }
+              ],
+              "filename": "29067fc8-0212-f141-2e18-becd9288203e"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_06_the_ancient_prayer_of_the_forest/e923900330817b61",
+          "title": "Track 06 The Ancient Prayer Of The Forest",
+          "order": 6,
+          "prompt": "Deep Orthodox-inspired sacred choral music, 54 BPM, resonant male bass voices, warm tenor choir and slowly evolving vocal harmonies. Simple repeating five-note chant motif, ancient modal movement, rich low-register resonance, long unhurried phrases, solemn luminous atmosphere, a cappella, no percussion, no instruments, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/1/78f8fe90-93af-d29c-8e21-12951a2b6a02.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/variation_01/78f8fe90-93af-d29c-8e21-12951a2b6a02.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/variation_01/78f8fe90-93af-d29c-8e21-12951a2b6a02.flac"
+                }
+              ],
+              "filename": "78f8fe90-93af-d29c-8e21-12951a2b6a02"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/1/da48bf28-9ef9-306a-d6cf-f2d47a000ea7.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/variation_01/da48bf28-9ef9-306a-d6cf-f2d47a000ea7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/variation_01/da48bf28-9ef9-306a-d6cf-f2d47a000ea7.flac"
+                }
+              ],
+              "filename": "da48bf28-9ef9-306a-d6cf-f2d47a000ea7"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/1/d320aac6-6db2-2d4d-9945-a5ac41f1e239.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/variation_01/d320aac6-6db2-2d4d-9945-a5ac41f1e239.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_06_the_ancient_prayer_of_the_forest/variation_01/d320aac6-6db2-2d4d-9945-a5ac41f1e239.flac"
+                }
+              ],
+              "filename": "d320aac6-6db2-2d4d-9945-a5ac41f1e239"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_07_two_wanderers_under_the_winter_sky/67324b6597b52bdc",
+          "title": "Track 07 Two Wanderers Under The Winter Sky",
+          "order": 7,
+          "prompt": "Luminous sacred ambient chamber music, 60 BPM, warm pipe organ, expressive solo cello, soft sustained analog synthesizer pads and distant wordless choral harmonies. Slow ascending cello melody, gentle minor-to-major harmonic movement, long overlapping tones, spacious cathedral reverb, restrained gradual crescendo, no drums, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/1/04f8d111-10a8-fcf7-712b-afd5910cb30d.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/variation_01/04f8d111-10a8-fcf7-712b-afd5910cb30d.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/variation_01/04f8d111-10a8-fcf7-712b-afd5910cb30d.flac"
+                }
+              ],
+              "filename": "04f8d111-10a8-fcf7-712b-afd5910cb30d"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/1/a21910e2-f715-9d93-80ff-d8f07c003856.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/variation_01/a21910e2-f715-9d93-80ff-d8f07c003856.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/variation_01/a21910e2-f715-9d93-80ff-d8f07c003856.flac"
+                }
+              ],
+              "filename": "a21910e2-f715-9d93-80ff-d8f07c003856"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/1/123d6297-aff2-2de9-d1a0-b266fcb2f9a1.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/variation_01/123d6297-aff2-2de9-d1a0-b266fcb2f9a1.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_07_two_wanderers_under_the_winter_sky/variation_01/123d6297-aff2-2de9-d1a0-b266fcb2f9a1.flac"
+                }
+              ],
+              "filename": "123d6297-aff2-2de9-d1a0-b266fcb2f9a1"
+            }
+          ]
+        },
+        {
+          "id": "flicker_and_santa_in_the_winter_forest_sacred_music/track_08_the_forest_keeps_their_footsteps/de7fa4d23c767b6a",
+          "title": "Track 08 The Forest Keeps Their Footsteps",
+          "order": 8,
+          "prompt": "Tender sacred ambient electronic and choral music, 58 BPM, deep soft pipe organ, warm analog synthesizer pads, distant male choir singing sustained wordless vowels and delicate glass-like harmonics. Slow returning three-note melody, suspended modal harmonies gradually resolving into quiet major chords, spacious reverberation, long peaceful decrescendo, no percussion, no sharp attacks, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/1/6b3c9ace-12b5-b932-303e-659a17350246.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/variation_01/6b3c9ace-12b5-b932-303e-659a17350246.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/variation_01/6b3c9ace-12b5-b932-303e-659a17350246.flac"
+                }
+              ],
+              "filename": "6b3c9ace-12b5-b932-303e-659a17350246"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/1/6ab3c172-7483-e8d6-871c-605e7cbd7e8f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/variation_01/6ab3c172-7483-e8d6-871c-605e7cbd7e8f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/variation_01/6ab3c172-7483-e8d6-871c-605e7cbd7e8f.flac"
+                }
+              ],
+              "filename": "6ab3c172-7483-e8d6-871c-605e7cbd7e8f"
+            },
+            {
+              "id": "studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/1/bad16ab2-bf8a-d4e1-29ec-8822f177840b.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1796630268.1565754,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/variation_01/bad16ab2-bf8a-d4e1-29ec-8822f177840b.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_0b43f5da4e0344a8/track_08_the_forest_keeps_their_footsteps/variation_01/bad16ab2-bf8a-d4e1-29ec-8822f177840b.flac"
+                }
+              ],
+              "filename": "bad16ab2-bf8a-d4e1-29ec-8822f177840b"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
