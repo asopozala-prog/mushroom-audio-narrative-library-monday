@@ -3680,6 +3680,557 @@
           ]
         }
       ]
+    },
+    {
+      "id": "santa_postcard_part_three_the_last_spell",
+      "title": "Santa Postcard Part Three The Last Spell",
+      "description": "The human offers Santa a gift unlike anything he has ever received: a spell that will open a journey beneath his feet when he discovers what he truly wants, leading him beyond his sleigh and reindeer into another universe of wanting and not wanting. At the end of that journey, he will emerge as a new creature, and when he looks back, the gate will appear as an ancient grave shaped like a cave, marking his birth into earthly joy, pain, satisfaction, and loss. When Santa asks how such a gift is possible, the human reveals that she is an ancient god, once created through humanity's prayers to the powers of nature, but now forgotten and approaching the end of her existence. This will be her final spell before she disappears and returns to nature, and Santa accepts it with wonder and melancholy. He then offers her a gift in return, because even while longing to become something else, he is still Santa Claus. She wishes that everyone might receive gifts as blessings rather than poison, and three weeks before Christmas, the two beings exchange their gifts.",
+      "scenes": [
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_01_batch_story/df81b598af662b8a",
+          "title": "Track 01 Batch Story",
+          "order": 1,
+          "prompt": "The human offers Santa a gift unlike anything he has ever received: a spell that will open a journey beneath his feet when he discovers what he truly wants, leading him beyond his sleigh and reindeer into another universe of wanting and not wanting. At the end of that journey, he will emerge as a new creature, and when he looks back, the gate will appear as an ancient grave shaped like a cave, marking his birth into earthly joy, pain, satisfaction, and loss. When Santa asks how such a gift is possible, the human reveals that she is an ancient god, once created through humanity's prayers to the powers of nature, but now forgotten and approaching the end of her existence. This will be her final spell before she disappears and returns to nature, and Santa accepts it with wonder and melancholy. He then offers her a gift in return, because even while longing to become something else, he is still Santa Claus. She wishes that everyone might receive gifts as blessings rather than poison, and three weeks before Christmas, the two beings exchange their gifts.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_01_batch_story/1/45dd75d4-1333-9c2c-162c-35c07aa25ed5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_01_batch_story/variation_01/45dd75d4-1333-9c2c-162c-35c07aa25ed5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_01_batch_story/variation_01/45dd75d4-1333-9c2c-162c-35c07aa25ed5.flac"
+                }
+              ],
+              "filename": "45dd75d4-1333-9c2c-162c-35c07aa25ed5"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_01_batch_story/1/75afee19-cc81-a6f5-4506-c091156c9ba7.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_01_batch_story/variation_01/75afee19-cc81-a6f5-4506-c091156c9ba7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_01_batch_story/variation_01/75afee19-cc81-a6f5-4506-c091156c9ba7.flac"
+                }
+              ],
+              "filename": "75afee19-cc81-a6f5-4506-c091156c9ba7"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_01_batch_story/1/e235bbb9-bbc9-10e6-3bb1-eb0524311fe5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_01_batch_story/variation_01/e235bbb9-bbc9-10e6-3bb1-eb0524311fe5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_01_batch_story/variation_01/e235bbb9-bbc9-10e6-3bb1-eb0524311fe5.flac"
+                }
+              ],
+              "filename": "e235bbb9-bbc9-10e6-3bb1-eb0524311fe5"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_02_the_gift_of_an_unwritten_journey/906442b53bc3e5d0",
+          "title": "Track 02 The Gift Of An Unwritten Journey",
+          "order": 2,
+          "prompt": "Luminous sacred ambient electronic instrumental, 60 BPM, warm analog synthesizer pads, deep resonant drones and distant glass-like harmonics. Slow ascending three-note melody, suspended major seventh harmonies, spacious cathedral-like reverberation, gentle gradual expansion, no drums, no sharp attacks, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/1/a152bf79-96e2-f2eb-0a38-f28f7e7e582f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/variation_01/a152bf79-96e2-f2eb-0a38-f28f7e7e582f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/variation_01/a152bf79-96e2-f2eb-0a38-f28f7e7e582f.flac"
+                }
+              ],
+              "filename": "a152bf79-96e2-f2eb-0a38-f28f7e7e582f"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/1/2e6998a9-7350-02c4-e008-0160bce17806.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/variation_01/2e6998a9-7350-02c4-e008-0160bce17806.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/variation_01/2e6998a9-7350-02c4-e008-0160bce17806.flac"
+                }
+              ],
+              "filename": "2e6998a9-7350-02c4-e008-0160bce17806"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/1/53cdc9ee-14fa-a9b7-1d1c-7a0e0546bec6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/variation_01/53cdc9ee-14fa-a9b7-1d1c-7a0e0546bec6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_02_the_gift_of_an_unwritten_journey/variation_01/53cdc9ee-14fa-a9b7-1d1c-7a0e0546bec6.flac"
+                }
+              ],
+              "filename": "53cdc9ee-14fa-a9b7-1d1c-7a0e0546bec6"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_03_a_road_beneath_his_feet/e30ea6efd1f9c11b",
+          "title": "Track 03 A Road Beneath His Feet",
+          "order": 3,
+          "prompt": "Tender melodic ambient electronic chamber instrumental, 64 BPM, expressive solo cello, warm analog synthesizer lead and soft sustained pads. Long ascending cello phrases, patient repeating melodic motif, minor harmonies gradually opening into luminous major chords, smooth legato movement, no percussion, no abrupt accents, no vocals.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/1/21a58e7b-2721-539f-73aa-518a3bb1cb26.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/variation_01/21a58e7b-2721-539f-73aa-518a3bb1cb26.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/variation_01/21a58e7b-2721-539f-73aa-518a3bb1cb26.flac"
+                }
+              ],
+              "filename": "21a58e7b-2721-539f-73aa-518a3bb1cb26"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/1/ce0d0aa2-5767-1e34-1d43-d13545539aba.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/variation_01/ce0d0aa2-5767-1e34-1d43-d13545539aba.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/variation_01/ce0d0aa2-5767-1e34-1d43-d13545539aba.flac"
+                }
+              ],
+              "filename": "ce0d0aa2-5767-1e34-1d43-d13545539aba"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/1/2f26a998-2cd5-0257-a7e7-b85fd73c43c7.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/variation_01/2f26a998-2cd5-0257-a7e7-b85fd73c43c7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_03_a_road_beneath_his_feet/variation_01/2f26a998-2cd5-0257-a7e7-b85fd73c43c7.flac"
+                }
+              ],
+              "filename": "2f26a998-2cd5-0257-a7e7-b85fd73c43c7"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_04_the_universe_of_want_and_not_want/f92ba3c9cf947a80",
+          "title": "Track 04 The Universe Of Want And Not Want",
+          "order": 4,
+          "prompt": "Mysterious sacred ambient electronic instrumental, 58 BPM, deep resonant synthesizer drones, soft pipe organ flutes and distant wordless choir. Two contrasting melodic motifs slowly intertwine, suspended modal harmonies, spacious natural reverberation, restrained gradual swells, no drums, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/1/f5b92fbd-d1b8-5097-3036-f8e13ceb0597.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/variation_01/f5b92fbd-d1b8-5097-3036-f8e13ceb0597.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/variation_01/f5b92fbd-d1b8-5097-3036-f8e13ceb0597.flac"
+                }
+              ],
+              "filename": "f5b92fbd-d1b8-5097-3036-f8e13ceb0597"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/1/b89474bf-41d9-9cd2-dd49-35a4e363ddee.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/variation_01/b89474bf-41d9-9cd2-dd49-35a4e363ddee.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/variation_01/b89474bf-41d9-9cd2-dd49-35a4e363ddee.flac"
+                }
+              ],
+              "filename": "b89474bf-41d9-9cd2-dd49-35a4e363ddee"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/1/c042e953-3def-ef11-479c-6c0b23e9cf2f.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/variation_01/c042e953-3def-ef11-479c-6c0b23e9cf2f.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_04_the_universe_of_want_and_not_want/variation_01/c042e953-3def-ef11-479c-6c0b23e9cf2f.flac"
+                }
+              ],
+              "filename": "c042e953-3def-ef11-479c-6c0b23e9cf2f"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_05_the_ancient_grave_shaped_like_a_cave/36f4b84ae525cc40",
+          "title": "Track 05 The Ancient Grave Shaped Like A Cave",
+          "order": 5,
+          "prompt": "Solemn atmospheric ambient electronic and choral music, 56 BPM, deep wordless male choir, low pipe organ tones, warm analog pads and distant crystalline harmonics. Slow descending chant motif, ancient modal harmonies, long overlapping resonances, gentle movement from darkness toward warmth, no percussion, no sharp attacks, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/1/3ea33477-7075-0f4e-5d74-5c62d7d7d96c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/variation_01/3ea33477-7075-0f4e-5d74-5c62d7d7d96c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/variation_01/3ea33477-7075-0f4e-5d74-5c62d7d7d96c.flac"
+                }
+              ],
+              "filename": "3ea33477-7075-0f4e-5d74-5c62d7d7d96c"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/1/35e16b7a-4ee8-5651-fe4d-799a68f41330.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/variation_01/35e16b7a-4ee8-5651-fe4d-799a68f41330.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/variation_01/35e16b7a-4ee8-5651-fe4d-799a68f41330.flac"
+                }
+              ],
+              "filename": "35e16b7a-4ee8-5651-fe4d-799a68f41330"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/1/a841621a-f79b-b79b-fca0-ce658b9c8006.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/variation_01/a841621a-f79b-b79b-fca0-ce658b9c8006.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_05_the_ancient_grave_shaped_like_a_cave/variation_01/a841621a-f79b-b79b-fca0-ce658b9c8006.flac"
+                }
+              ],
+              "filename": "a841621a-f79b-b79b-fca0-ce658b9c8006"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_06_the_last_spell_of_a_forgotten_god/d9c4b82de902da29",
+          "title": "Track 06 The Last Spell Of A Forgotten God",
+          "order": 6,
+          "prompt": "Sacred cinematic ambient electronic instrumental, 60 BPM, deep sustained pipe organ, warm analog synthesizer drones, expressive solo cello and distant wordless mixed choir. Long ascending melody, rich suspended minor harmonies gradually opening into radiant major chords, slow solemn crescendo, spacious cathedral reverb, no drums, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/1/0f50a91b-2fb3-9b0c-f7cb-5ebdd51a2765.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/variation_01/0f50a91b-2fb3-9b0c-f7cb-5ebdd51a2765.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/variation_01/0f50a91b-2fb3-9b0c-f7cb-5ebdd51a2765.flac"
+                }
+              ],
+              "filename": "0f50a91b-2fb3-9b0c-f7cb-5ebdd51a2765"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/1/4f0443d7-2587-0ab7-59d6-ad28a9e733d5.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/variation_01/4f0443d7-2587-0ab7-59d6-ad28a9e733d5.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/variation_01/4f0443d7-2587-0ab7-59d6-ad28a9e733d5.flac"
+                }
+              ],
+              "filename": "4f0443d7-2587-0ab7-59d6-ad28a9e733d5"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/1/d3cd7ec0-07b9-0b23-0719-a998ec9acaf7.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/variation_01/d3cd7ec0-07b9-0b23-0719-a998ec9acaf7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_06_the_last_spell_of_a_forgotten_god/variation_01/d3cd7ec0-07b9-0b23-0719-a998ec9acaf7.flac"
+                }
+              ],
+              "filename": "d3cd7ec0-07b9-0b23-0719-a998ec9acaf7"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_07_returning_to_the_nature_that_made_me/295a252773e62e04",
+          "title": "Track 07 Returning To The Nature That Made Me",
+          "order": 7,
+          "prompt": "Deep luminous sacred ambient electronic music, 58 BPM, warm resonant synthesizer drones, soft sustained organ harmonics and distant wordless choir. Sparse descending three-note motif gradually dissolving into long overlapping tones, subtle modal harmonic movement, spacious natural reverb, gentle peaceful decrescendo, no percussion, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/1/86dcd368-64ed-7cd8-46ec-85bbedac4791.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/variation_01/86dcd368-64ed-7cd8-46ec-85bbedac4791.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/variation_01/86dcd368-64ed-7cd8-46ec-85bbedac4791.flac"
+                }
+              ],
+              "filename": "86dcd368-64ed-7cd8-46ec-85bbedac4791"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/1/94a6e6a9-349e-244e-f298-34e64b90c2d7.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/variation_01/94a6e6a9-349e-244e-f298-34e64b90c2d7.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/variation_01/94a6e6a9-349e-244e-f298-34e64b90c2d7.flac"
+                }
+              ],
+              "filename": "94a6e6a9-349e-244e-f298-34e64b90c2d7"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/1/31438773-87ff-2eaf-8f7c-9b04e90efe4c.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/variation_01/31438773-87ff-2eaf-8f7c-9b04e90efe4c.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_07_returning_to_the_nature_that_made_me/variation_01/31438773-87ff-2eaf-8f7c-9b04e90efe4c.flac"
+                }
+              ],
+              "filename": "31438773-87ff-2eaf-8f7c-9b04e90efe4c"
+            }
+          ]
+        },
+        {
+          "id": "santa_postcard_part_three_the_last_spell/track_08_may_every_gift_become_a_blessing/7ae5378c590e2ce3",
+          "title": "Track 08 May Every Gift Become A Blessing",
+          "order": 8,
+          "prompt": "Tender luminous sacred ambient electronic chamber music, 62 BPM, intimate electric piano, expressive solo cello, warm analog synthesizer pads and distant wordless choral harmonies. A simple returning three-note melody gradually opens into affectionate ascending phrases, suspended minor harmonies resolving into rich warm major seventh chords, spacious natural reverberation, gentle radiant crescendo followed by a long peaceful decrescendo, no drums, no sharp attacks, no lyrics.",
+          "recordings": [
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/1/75299d1c-7f8f-754a-3f50-c2aa02b597d8.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/variation_01/75299d1c-7f8f-754a-3f50-c2aa02b597d8.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/variation_01/75299d1c-7f8f-754a-3f50-c2aa02b597d8.flac"
+                }
+              ],
+              "filename": "75299d1c-7f8f-754a-3f50-c2aa02b597d8"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/1/6124c5b0-e7c7-6cbc-1038-e440946c2ed6.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/variation_01/6124c5b0-e7c7-6cbc-1038-e440946c2ed6.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/variation_01/6124c5b0-e7c7-6cbc-1038-e440946c2ed6.flac"
+                }
+              ],
+              "filename": "6124c5b0-e7c7-6cbc-1038-e440946c2ed6"
+            },
+            {
+              "id": "studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/1/1a22fa98-be3f-c8b4-3136-1a8df3698559.flac",
+              "model": "ACE-Step 1.5 · Turbo",
+              "generation_turn": 1,
+              "notebook": "asopozala/mushroom-house-ace-step-music-studio",
+              "route": "turbo",
+              "batch_size": 3,
+              "timestamp": 1797274162.995771,
+              "audio": {
+                "format": "flac",
+                "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/variation_01/1a22fa98-be3f-c8b4-3136-1a8df3698559.flac"
+              },
+              "downloads": [
+                {
+                  "format": "flac",
+                  "url": "https://raw.githubusercontent.com/asopozala-prog/mushroom-audio-narrative-library-monday/main/studio_batch_77ff28ba25fe4782/track_08_may_every_gift_become_a_blessing/variation_01/1a22fa98-be3f-c8b4-3136-1a8df3698559.flac"
+                }
+              ],
+              "filename": "1a22fa98-be3f-c8b4-3136-1a8df3698559"
+            }
+          ]
+        }
+      ]
     }
   ]
 }
